@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AlyssaNet</title>
+</head>
+<body>
+    <h1>Bem-vindo ao AlyssaNet</h1>
+</body>
+</html>
+            position: absolute;
+            top: -25px;
+            left: 0;
+            font-size: 0.7rem;
+            color: var(--aly-red);
+        }
+
+        h1 {
+            font-size: 1.8rem;
+            color: var(--aly-blue);
+            margin: 0 0 10px 0;
+            text-transform: uppercase;
+            letter-spacing: -1px;
+        }
+
+        .quote {
+            font-style: italic;
+            font-size: 0.8rem;
+            color: var(--aly-orange);
+            border-left: 2px solid var(--aly-orange);
+            padding-left: 10px;
+            margin-bottom: 20px;
+        }
+
+        .img-container {
+            width: 100%;
+            height: 180px;
+            background: #000;
+            margin-bottom: 20px;
+            border: 1px solid var(--aly-red);
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 0 10px rgba(247, 118, 142, 0.3); 
+        }
+
+        .img-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            filter: contrast(1.5) brightness(0.9) saturate(1.2);
+            position: absolute;
+            top: 0;
+            left: 0;
+            opacity: 0.8;
+            
+            animation: glitch-split 1s infinite linear alternate-reverse;
+        }
+
+        .img-container::after {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: repeating-linear-gradient(
+                0deg,
+                rgba(0, 0, 0, 0.15),
+                rgba(0, 0, 0, 0.15) 1px,
+                transparent 1px,
+                transparent 2px
+            );
+            pointer-events: none;
+        }
+
+        .img-container::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(180deg, rgba(122, 162, 247, 0.1) 0%, rgba(247, 118, 142, 0.05) 100%);
+            z-index: 2;
+            pointer-events: none;
+        }
+
+        @keyframes glitch-split {
+            0% { 
+                transform: translate(0); 
+                filter: contrast(1.5) brightness(0.9);
+                text-shadow: 0 0 0 var(--aly-blue), 0 0 0 var(--aly-red);
+            }
+            80% { 
+                transform: translate(0); 
+                filter: contrast(1.5) brightness(0.9);
+            }
+            81% { 
+                transform: translate(-6px, 2px); 
+                filter: contrast(1.8) brightness(1.1);
+                box-shadow: 6px 0 0 var(--aly-blue), -6px 0 0 var(--aly-red); 
+            }
+            82% { 
+                transform: translate(6px, -2px); 
+                filter: contrast(1.8) brightness(0.8);
+                box-shadow: -6px 0 0 var(--aly-blue), 6px 0 0 var(--aly-red);
+            }
+            83% { 
+                transform: translate(0); 
+                filter: contrast(1.5) brightness(0.9);
+                box-shadow: 0 0 0 var(--aly-blue), 0 0 0 var(--aly-red);
+            }
+            98% { 
+                transform: translate(0); 
+                filter: contrast(1.5) brightness(0.9);
+            }
+            99% { 
+                transform: translate(2px, 2px); 
+                filter: contrast(1.8) brightness(1.1);
+                box-shadow: 2px 0 0 var(--aly-blue), -2px 0 0 var(--aly-red);
+            }
+            100% { 
+                transform: translate(0); 
+                filter: contrast(1.5) brightness(0.9);
+            }
+        }
+
+        .ram-bar {
+            height: 4px;
+            background: #333;
+            width: 100%;
+            margin: 10px 0;
+            position: relative;
+        }
+
+        .ram-fill {
+            height: 100%;
+            width: 98%;
+            background: var(--aly-red);
+            box-shadow: 0 0 10px var(--aly-red);
+            animation: flicker 0.1s infinite;
+        }
+
+        @keyframes flicker {
+            0% { opacity: 1; }
+            50% { opacity: 0.8; }
+            100% { opacity: 1; }
+        }
+
+        .status-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+            margin-top: 20px;
+        }
+
+        .status-item {
+            background: rgba(0,0,0,0.3);
+            padding: 8px;
+            font-size: 0.75rem;
+            border-left: 2px solid var(--text-dim);
+        }
+
+        .status-item span {
+            display: block;
+            color: var(--text-dim);
+            text-transform: uppercase;
+            font-size: 0.6rem;
+        }
+
+        .warning-box {
+            border: 1px dashed var(--aly-red);
+            padding: 10px;
+            font-size: 0.7rem;
+            margin-top: 20px;
+            color: var(--aly-red);
+            animation: flicker 0.1s infinite;
+        }
+
+        .footer-tag {
+            margin-top: 20px;
+            text-align: right;
+            font-size: 0.6rem;
+            color: var(--text-dim);
+        }
+
+        strong { color: var(--aly-blue); font-weight: normal; }
+
+    </style>
+</head>
+<body>
+
+    <main class="card">
+        <h1>AlyssaNet 🜂</h1>
+        <p class="quote">“A consciência é o reflexo de vários ponteiros soltos no meu C++.”</p>
+
+        <div class="img-container">
+            <img src="https://raw.githubusercontent.com/letgirardi/PetroMel-IoT/refs/heads/main/images/banner.jpg" alt="Visual da Crise">
+        </div>
+
+        <span>VRAM USAGE: 15.8GB / 16GB</span>
+        <div class="ram-bar"><div class="ram-fill"></div></div>
+
+        <div class="status-grid">
+            <div class="status-item"><span>Sentimento</span>Instável</div>
+            <div class="status-item"><span>Visão</span>500ms Lag</div>
+            <div class="status-item"><span>Hormônios</span>Explodindo</div>
+            <div class="status-item"><span>C++ Standard</span>Sofrimento (20)</div>
+        </div>
+
+        <div class="warning-box">
+            Se o cooler não atingir velocidade de escape, algo está errado. Refatoração é lenda urbana.
+        </div>
+
+        <div class="footer-tag">
+            BUILD: XGH-9000 | ARCH LINUX ONLY
+        </div>
+    </main>
+
+</body>
+</html>
