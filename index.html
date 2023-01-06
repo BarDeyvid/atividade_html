@@ -26,6 +26,16 @@
             margin: 0;
             overflow: hidden;
         }
+
+        body::before {
+            content: "SEGFAULT_0x0045F C0RE_______ DUMPED";
+            position: absolute;
+            font-size: 10rem;
+            opacity: 0.03;
+            font-weight: bold;
+            z-index: -1;
+            transform: rotate(-15deg);
+        }
     </style>
 </head>
 <body>
