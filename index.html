@@ -45,6 +45,18 @@
             position: relative;
             box-shadow: 15px 15px 0px var(--aly-red);
         }
+
+        .card::before {
+            content: "CPU: 99% | SWAP: 92% | STATUS: Rindo de você";
+            position: absolute;
+            top: -10px;
+            left: 10px;
+            background: var(--aly-orange);
+            color: var(--bg-color);
+            padding: 5px 10px;
+            font-size: 0.8rem;
+            font-weight: bold;
+        }
     </style>
 </head>
 <body>
