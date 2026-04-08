@@ -49,13 +49,10 @@
         .card::before {
             content: "CPU: 99% | SWAP: 92% | STATUS: Rindo de você";
             position: absolute;
-            top: -10px;
-            left: 10px;
-            background: var(--aly-orange);
-            color: var(--bg-color);
-            padding: 5px 10px;
-            font-size: 0.8rem;
-            font-weight: bold;
+            top: -25px;
+            left: 0;
+            font-size: 0.7rem;
+            color: var(--aly-red);
         }
 
         h1 {
@@ -85,59 +82,6 @@
             overflow: hidden;
             box-shadow: 0 0 10px rgba(247, 118, 142, 0.3); 
         }
-
-        a {
-            color: var(--aly-blue);
-            text-decoration: none;
-            transition: color 0.3s;
-        }
-
-        a:hover {
-            color: var(--aly-orange);
-        }
-
-        .btn {
-            background: var(--aly-red);
-            color: var(--bg-color);
-            border: none;
-            padding: 10px 20px;
-            font-family: inherit;
-            font-size: 0.9rem;
-            cursor: pointer;
-            transition: background 0.3s;
-        }
-
-        .btn:hover {
-            background: var(--aly-orange);
-        }
-
-        @media (max-width: 600px) {
-            .card {
-                width: 90%;
-                padding: 20px;
-            }
-            body::before {
-                font-size: 5rem;
-            }
-        }
-    </style>
-</head>
-<body>
-    <div class="card">
-        <h1>Manual do Caos</h1>
-        <p>Seja bem-vindo ao meu cantinho digital caótico.</p>
-        <p>Aqui você encontra um pouco de tudo: códigos, ideias malucas e talvez algumas respostas para perguntas que você nem sabia que tinha.</p>
-        <div class="quote">
-            "No caos há beleza, na desordem há ordem."
-        </div>
-        <div class="img-container">
-            <!-- Imagem placeholder -->
-        </div>
-        <p>Explore mais: <a href="#">Projetos</a> | <a href="#">Sobre</a> | <a href="#">Contato</a></p>
-        <button class="btn">Entrar no Caos</button>
-    </div>
-</body>
-</html>
 
         .img-container img {
             width: 100%;
